@@ -1,0 +1,23 @@
+{
+  "name": "finway-expo-go",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "html": "node scripts/build-html.js",
+    "start": "node scripts/build-html.js && expo start",
+    "tunnel": "node scripts/build-html.js && expo start --tunnel"
+  },
+  "dependencies": {
+    "expo": "~58.1.0",
+    "expo-constants": "~58.0.16",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-webview": "14.0.1",
+    "expo-location": "~58.0.23"
+  },
+  "devDependencies": {
+    "@expo/ngrok": "^4.1.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "FinWay",
+    "slug": "finway-expo-go",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": false, "infoPlist": { "NSLocationWhenInUseUsageDescription": "FinWay utilise votre position pour remplir le départ ou l'endroit de la panne." } },
+    "android": { "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"] },
+    "extra": {
+      "webUrl": "http://192.168.11.229/finway/"
+    }
+  }
+}
